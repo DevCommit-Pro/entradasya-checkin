@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholder de ejemplo en .env.example (no es un secreto real)"
+paths = ['''\.env\.example$''']
